@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+
+# Large dataset files
+data/raw/
+data/clean/*.csv
+data/clean/*.db
+data/rejected/
+
+# Customer-level generated data
+reports/rfm_customer_data.csv
+reports/sql_results/customer_rfm.csv
