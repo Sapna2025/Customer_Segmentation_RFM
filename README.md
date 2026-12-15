@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Segmentation Using RFM Analysis
 
 ## Project Overview
@@ -49,3 +50,7 @@ UCI Machine Learning Repository – Online Retail II.
 
 ## Conclusion
 The project demonstrates data cleaning, SQL analysis, RFM-based customer segmentation, and interactive business intelligence dashboards.
+=======
+# Customer_Segmentation_RFM
+Customer segmentation and retail analytics using RFM analysis, Python, SQL, Excel, Power BI and Streamlit.
+>>>>>>> 470f8383aec6d2151024b14c8691cbbc8dc94090
